@@ -1,0 +1,6 @@
+{
+  "name": "من رمادها قامت",
+  "description": "منصة تعليمية وتثقيفية عربية لفهم الانفعال، والمرونة النفسية، وإعادة البناء الذاتي اليومي بأسلوب علمي مبسّط ومحترم.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
